@@ -1,0 +1,10 @@
+#!/usr/bin/env bash
+set -eu
+cd "$(dirname "$0")"
+export PYTHONDONTWRITEBYTECODE=1
+python3 -B -m unittest discover -s tests
+python3 -B -m irmaa_tier_check --tax-year 2025 samples/clean_boundaries.csv > /dev/null
+python3 -B -m irmaa_tier_check --json samples/clean_no_claim_cols.csv > /dev/null
+status=0
+python3 -B -m irmaa_tier_check samples/mixed_cases.csv > /dev/null || status=$?
+[ "$status" -eq 1 ]

@@ -1,0 +1,15 @@
+status,magi,coverage,part_b_total,part_d_adjustment
+single,112000,full,209.40,0.00
+single,112001,full,293.10,15.40
+single,141000,full,293.10,15.40
+single,141001,full,418.80,39.70
+single,499999,full,670.00,88.30
+single,500000,full,711.80,96.40
+joint,224000,full,209.40,0.00
+joint,224001,full,293.10,15.40
+joint,749999,full,670.00,88.30
+joint,750000,full,711.80,96.40
+mfs_together,387999,full,670.00,88.30
+mfs_together,388000,full,711.80,96.40
+mfs_apart,388000,full,670.00,88.30
+single,150000,immuno,335.10,39.70
